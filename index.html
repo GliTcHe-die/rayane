@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📘 منصة التمارين الدراسية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📘 منصة التمارين الدراسية</h1>
+</header>
+
+<section class="subjects" id="subjectsSection">
+  <div class="subject-box" onclick="selectSubject('الرياضيات')">الرياضيات</div>
+  <div class="subject-box" onclick="selectSubject('الفيزياء')">الفيزياء</div>
+  <div class="subject-box" onclick="selectSubject('التاريخ')">التاريخ</div>
+  <div class="subject-box" onclick="selectSubject('الجغرافيا')">الجغرافيا</div>
+  <div class="subject-box" onclick="selectSubject('التربية الإسلامية')">التربية الإسلامية</div>
+  <div class="subject-box" onclick="selectSubject('اللغة العربية')">اللغة العربية</div>
+  <div class="subject-box" onclick="selectSubject('اللغة الإنجليزية')">اللغة الإنجليزية</div>
+</section>
+
+<div class="exercise-list" id="exerciseList">
+  <h2>اختر مادة لعرض التمارين</h2>
+</div>
+
+<div class="add-exercise" id="addExerciseBox">
+  <button onclick="goBack()">⬅ العودة إلى قائمة المواد</button>
+  <h2>➕ إضافة تمرين جديد</h2>
+  <input type="text" id="teacherName" placeholder="اسم الأستاذ">
+  <textarea id="exerciseText" placeholder="نص التمرين"></textarea>
+  <input type="file" id="exerciseImage">
+  <input type="password" id="teacherCode" placeholder="كود الأستاذ">
+  <button onclick="addExercise()">نشر التمرين</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
